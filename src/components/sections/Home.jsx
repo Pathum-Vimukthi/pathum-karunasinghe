@@ -2,7 +2,7 @@ import DownloadIcon from "../../assets/download.png";
 import GitHubIcon from "../../assets/github.png";
 import LinkedInIcon from "../../assets/linkedin.png";
 import MyProfile from "../../assets/Pathum-Karunasinghe.jpeg";
-import MyResume from "../../assets/Pathum Karunasinghe.pdf";
+import MyResume from "../../assets/Pathum Karunasinghe ASE.pdf";
 import { RevealOnScroll } from "../RevealOnScroll";
 
 export const Home = () => {
